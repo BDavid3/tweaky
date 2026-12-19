@@ -893,6 +893,8 @@ GameObject:
   - component: {fileID: 1537821174}
   - component: {fileID: 1537821173}
   - component: {fileID: 1537821177}
+  - component: {fileID: 1537821179}
+  - component: {fileID: 1537821178}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1008,6 +1010,49 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 187988261ddc1994baaa5c9b69ff7e84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  moveSpeed: 5
+  jumpHeight: 1.2
+  gravity: -25
+  acc: 60
+  dec: 80
+--- !u!143 &1537821178
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1537821172}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 2
+  m_Radius: 0.5
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1537821179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1537821172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a011097d22127324384b6f65f2ba256a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Camera
+  cam: {fileID: 330585546}
 --- !u!1 &1768996797
 GameObject:
   m_ObjectHideFlags: 0
